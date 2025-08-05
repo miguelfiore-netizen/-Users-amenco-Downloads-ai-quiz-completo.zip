@@ -1,0 +1,7 @@
+cd /percorso/al/tuo/ai-quiz
+git init
+git add .
+git commit -m "Initial commit"
+git branch -M main
+git remote add origin https://github.com/tuo-username/ai-quiz.git
+git push -u origin main
